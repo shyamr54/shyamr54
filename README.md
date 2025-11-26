@@ -48,5 +48,5 @@ FastAPI LLM microservices
 High-retrieval RAG architectures
 
 🌐 Connect With Me
-<p align="center"> <a href="mailto:rathishyam157@gmail.com"><img src="https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="YOUR_BLOG"><img src="https://img.shields.io/badge/Blog-%23000000.svg?style=for-the-badge&logo=ghost&logoColor=white"/></a> </p>
+<p align="center"> <a href="mailto:rathishyam157@gmail.com"><img src="https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="[YOUR_LINKEDIN](https://www.linkedin.com/in/shyam-rathi5400/)"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="YOUR_BLOG"><img src="https://img.shields.io/badge/Blog-%23000000.svg?style=for-the-badge&logo=ghost&logoColor=white"/></a> </p>
 <p align="center"> <i>“Models learn patterns. Engineers teach purpose.”</i> ⚡ </p>
