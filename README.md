@@ -37,8 +37,6 @@ LLM comprehension pipeline
 
 OpenRouter + HF Models
 
-🔮 Neon Badges (Animated)
-<p align="center"> <img src="https://github-widgetbox.vercel.app/api/profile?username=shyamr54&theme=darkmode" /> </p> <p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=shyamr54&theme=matrix&margin-w=20" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=shark&animation=twinkling&color=0:00F5FF,100:0A0A0A&height=180&section=footer&text=Training...%20Serving...%20Improving&fontSize=28&fontColor=white" /> </p>
 🧩 Current Experiments
 
 Structuring autonomous LangGraph agents
