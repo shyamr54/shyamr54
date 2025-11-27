@@ -2,7 +2,7 @@
 
 Where neural circuits meet human curiosity.
 
-<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?color=15F7E9&size=28&center=true&vCenter=true&width=900&lines=AI+Engineer+%7C+RAG+Specialist+%7C+LangChain+%26+LangGraph+Builder;Building+Agents+That+Think+Before+They+Answer;Transformers+%E2%9E%A1%EF%B8%8FAutonomous+LLM+Systems;Making+Machines+Explain+Themselves+%F0%9F%94%8E" /> </p>
+<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?color=15F7E9&size=28&center=true&vCenter=true&width=900&lines=AAI+Engineer+%7C+RAG+Specialist+%7C+LangChain+%26+LangGraph+Builder;Building+Agents+That+Think+Before+They+Answer;Transformers+%E2%9E%A1%EF%B8%8FAutonomous+LLM+Systems;Making+Machines+Explain+Themselves+%F0%9F%94%8E" /> </p>
 🧠 Neural Signature
 
 I build AI systems that reason, retrieve, and respond with intention — stitched together from embeddings, vector spaces, and multi-agent flows.
